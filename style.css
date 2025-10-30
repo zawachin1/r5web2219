@@ -1,0 +1,228 @@
+/* ===== Webサイト全体のスタイル ===== */
+/* html */
+html {
+  height: 100%;
+}
+
+/* body */
+body {
+  font-family: sans-serif;
+  height: 100%;
+  margin: 0;
+}
+
+/* h1見出し */
+h1 {
+  color: #ffffee;/* フォントの色 */
+  font-size: 50px;/* フォントの大きさ */
+  font-family: Georgia;/* フォントの種類 */
+  border-style: solid;/* 線の種類 */
+  border-color: #8ad1b7;/* 線の色 */
+  border-width: 10px;/* 線の太さ */
+  text-align: center;/* 文字・画像を中央にそろえる */
+  border-radius: 90px;/* 枠線の角丸 */
+  padding: 20px;/* 内側の余白 */
+  margin: 30px;/* 外側の余白 */
+}
+
+/* ===== ヘッダーのスタイル ===== */
+/* ヘッダーの箱 */
+header {
+  background-image: url(narabi.jpg);/* 背景画像 */
+  height: 450px;/* 高さ */
+  background-repeat: no-repeat;
+  padding-top: 150px;
+  background-position: center;
+  background-size:cover;
+}
+
+
+/* ナビゲーションの箱 */
+nav {
+  background-color: #8f8a59;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* リスト全体 */
+nav ul {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+
+/* １つ１つのリスト */
+nav li {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+/* リンク */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* リンクにふれた時 */
+nav a:hover {
+  color: #ffcc11;
+}
+
+
+/* ===== お店紹介のスタイル ===== */
+/* セクション */
+.shop {
+  background-color: #ffffee;/* 背景の色 */
+  color: #663300;
+  padding: 30px;
+  border-radius: 30px;
+}
+
+/* h2見出し */
+.title {
+  font-size: 25px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 50px;
+}
+
+/* 段落 */
+.shop p {
+  font-size: 25px;
+  background-color: #ffffff;
+  padding: 18px;
+  border-radius: 30px;
+  height: 450px;
+}
+
+/* 画像 */
+.shop img {
+  float: right;/* 画像や箱の回り込み */
+}
+
+/* ===== パン紹介のスタイル ===== */
+/* セクション */
+.photo {
+  padding:15px;
+  background-image: url(siro.jpg);
+}
+
+/* h2見出し */
+.photo h2 {
+  color: #ffffff;
+  border-color: #ffcc11;
+}
+
+/* h3見出し */
+.photo h3 {
+  color: #663300;
+}
+
+/* 段落 */
+.photo p {
+  color: #ffffff;
+  clear: left;/* 画像や箱の回り込みをやめる */
+}
+
+/* 大きな箱 */
+.big {
+  background-color: #ffffff;
+  width: 450px;/* 横幅 */
+  padding: 10px;
+  margin: 15px;
+  box-shadow: 10px 10px 20px #000000;/* 影 */
+  float: left;
+}
+
+/* 小さな箱 */
+.small {
+  background-color: #ffffff;
+  width: 300px;
+  padding: 10px;
+  margin: 15px;
+  box-shadow: 10px 10px 20px #000000;
+  float:right;
+}
+
+
+
+/* ===== 値段表のスタイル ===== */
+/* セクション */
+.price {
+  padding: 30px;
+  background-image: url(painted-1809005_1280.jpg);
+}
+
+/* h2見出し */
+.price h2 {
+  color: #4b7d6b;
+  border-color: #3b5a5c;
+}
+
+/* 表 */
+.price table {
+  background-color: #f5faf8;
+  border-collapse: collapse;/* 表の隙間（すきま） */
+  width: 100%;
+  color: #000000;
+}
+.font_test {
+   font-size: 20px;    /* 文字サイズ指定 */
+    color: #ffffff;     /* 文字色指定 */
+}
+
+/* 表のセル */
+.price td {
+  border: 1px solid #000000;
+  padding: 10px;
+}
+
+/* 表の見出しセル */
+.price th {
+  border: 1px solid #000000;
+  padding: 10px;
+  background-color: #53917f;
+  text-align: left;
+}
+
+/* 表の見出しセル（季節） */
+.season th {
+  background-color: #699189;
+}
+
+
+/* ===== アクセス情報のスタイル ===== */
+/* セクション */
+.access {
+  padding: 30px;
+  background-color: #ffffdd;
+  height: 400px;
+  color: #663300;
+}
+
+/* h3見出し */
+.access h3 {
+  font-size: 50px;
+  font-family: Georgia;
+  margin-top: 0px;
+}
+
+/* リスト */
+.access ul {
+  list-style-type: none;/* リストのマーカー */
+  padding-left: 0px;
+}
+
+/* 箱 */
+.access div {
+  float: left;
+  width: 50%;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  background-color: #663300;
+  color: #ffffff;
+}
